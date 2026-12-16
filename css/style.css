@@ -1,13 +1,18 @@
 :root {
-  --primary: #1e3a8a;
-  --primary-dark: #115e59;
+  --primary: #0f4c81;
+  --primary-dark: #0a365c;
+  --heading: #0f2942;
   --accent: #f59e0b;
   --bg: #f8fafc;
   --surface: #ffffff;
   --text: #1e293b;
-  --muted: #64748b;
+  --muted: #334155;
   --border: #e2e8f0;
   --radius: 12px;
+}
+
+html {
+  scroll-padding-top: 90px;
 }
 
 * {
@@ -20,7 +25,7 @@ body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 img {
@@ -59,6 +64,7 @@ a {
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.5px;
+  color: var(--heading);
 }
 
 .logo span {
@@ -73,7 +79,7 @@ a {
 
 .nav-links a {
   font-weight: 600;
-  color: var(--muted);
+  color: #475569;
   padding: 6px 2px;
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
@@ -87,7 +93,7 @@ a {
 
 /* Hero */
 .hero {
-  background: linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 118, 110, 0.68)),
+  background: linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 76, 129, 0.72)),
               url("../images/hero.jpg") center/cover no-repeat;
   color: #ffffff;
   padding: 110px 0;
@@ -100,7 +106,7 @@ a {
 .badge {
   display: inline-block;
   background-color: var(--accent);
-  color: #1e293b;
+  color: #0f172a;
   font-size: 0.85rem;
   font-weight: 700;
   padding: 4px 12px;
@@ -116,7 +122,7 @@ a {
 
 .hero p {
   font-size: 1.1rem;
-  color: #e2e8f0;
+  color: #f1f5f9;
   margin-bottom: 28px;
 }
 
@@ -161,6 +167,7 @@ a {
 
 .section-title {
   font-size: 2rem;
+  color: var(--heading);
   margin-bottom: 8px;
 }
 
@@ -204,14 +211,15 @@ a {
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--primary);
-  background-color: #ccfbf1;
-  padding: 3px 10px;
+  background-color: #e0f2fe;
+  padding: 4px 10px;
   border-radius: 6px;
   margin-bottom: 10px;
 }
 
 .card-body h3 {
   font-size: 1.3rem;
+  color: var(--heading);
   margin-bottom: 8px;
 }
 
@@ -224,6 +232,11 @@ a {
 .card-link {
   font-weight: 700;
   color: var(--primary);
+  transition: color 0.2s;
+}
+
+.card-link:hover {
+  color: var(--primary-dark);
 }
 
 .info-strip {
@@ -236,150 +249,5 @@ a {
 
 /* Inner Page Banner */
 .page-banner {
-  background-color: var(--primary);
+  background: linear-gradient(135deg, var(--heading), var(--primary));
   color: #ffffff;
-  padding: 50px 0;
-}
-
-.page-banner h1 {
-  font-size: 2.2rem;
-  margin-bottom: 8px;
-}
-
-/* Routes List */
-.route-list {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-}
-
-.route-item {
-  display: grid;
-  grid-template-columns: 360px 1fr;
-  gap: 28px;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  align-items: center;
-}
-
-.route-item img {
-  width: 100%;
-  height: 100%;
-  min-height: 260px;
-  object-fit: cover;
-  background-color: #cbd5e1;
-}
-
-.route-details {
-  padding: 24px 24px 24px 0;
-}
-
-.route-details h2 {
-  margin-bottom: 10px;
-}
-
-.route-details p {
-  color: var(--muted);
-  margin-bottom: 16px;
-}
-
-.highlights {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 0.95rem;
-}
-
-/* Contact & Form */
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 40px;
-  align-items: start;
-}
-
-.contact-info h2 {
-  margin-bottom: 12px;
-}
-
-.contact-info p {
-  color: var(--muted);
-  margin-bottom: 20px;
-}
-
-.contact-details {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.contact-form {
-  background-color: var(--surface);
-  padding: 28px;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-}
-
-.form-group {
-  margin-bottom: 18px;
-}
-
-.form-group label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 6px;
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 10px 12px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-family: inherit;
-  font-size: 0.95rem;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  outline: 2px solid var(--primary);
-  border-color: transparent;
-}
-
-/* Footer */
-.site-footer {
-  background-color: #0f172a;
-  color: #cbd5e1;
-  padding: 28px 0;
-  margin-top: 40px;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-  font-size: 0.9rem;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .hero h1 {
-    font-size: 2rem;
-  }
-
-  .route-item,
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .route-details {
-    padding: 0 20px 24px 20px;
-  }
-}
